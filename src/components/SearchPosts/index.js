@@ -88,7 +88,7 @@ class SearchPosts extends Component {
   renderFailure = () => (
     <div className="search-failure">
       <img
-        src="https://res.cloudinary.com/dc2r0h6g5/image/upload/v1683534147/alert-triangle_hm7xgn.png"
+        src="https://res.cloudinary.com/ddwur8gbd/image/upload/v1783179768/Group_7522_qit3tq.png"
         alt="failure view"
         className="search-failure-image"
       />
@@ -106,7 +106,7 @@ class SearchPosts extends Component {
   renderNoResults = () => (
     <div className="search-empty">
       <img
-        src="https://assets.ccbp.in/frontend/react-js/instagram-mini-project/no-posts-img.png"
+        src="https://res.cloudinary.com/ddwur8gbd/image/upload/v1783180161/erroring_1_fbgteh.png"
         alt="search not found"
         className="search-empty-image"
       />

@@ -100,6 +100,7 @@ class Login extends Component {
                 value={username}
                 className="input"
                 onChange={this.onChangeUsername}
+                placeholder="rahul"
               />
             </div>
 
@@ -114,6 +115,7 @@ class Login extends Component {
                 value={password}
                 className="input"
                 onChange={this.onChangePassword}
+                placeholder="rahul@2021"
               />
             </div>
 
