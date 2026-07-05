@@ -1,0 +1,172 @@
+.post-card {
+  width: 70%;
+  margin: 30px auto;
+  border: 1px solid #dbdbdb;
+  background-color: #ffffff;
+  border-radius: 4px;
+}
+
+.profile-container {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+
+.profile-pic {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.nav-link,
+.caption-link {
+  text-decoration: none;
+}
+
+.user-name {
+  margin-left: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.post-image {
+  width: 100%;
+  display: block;
+}
+
+.icons-container {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+
+.icon-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  margin-right: 16px;
+}
+
+.icon {
+  font-size: 22px;
+  color: #262626;
+}
+
+.liked-icon {
+  font-size: 22px;
+  color: #ed4956;
+}
+
+.likes {
+  padding: 0 15px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.caption {
+  padding: 10px 15px 0;
+  margin: 0;
+  font-size: 14px;
+  color: #262626;
+}
+
+.username {
+  font-weight: 600;
+  color: #262626;
+}
+
+.comments-list {
+  list-style-type: none;
+  padding: 8px 15px;
+  margin: 0;
+}
+
+.comment-item {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #262626;
+}
+
+.comment-user {
+  font-weight: 600;
+}
+
+.date {
+  padding: 8px 15px 15px;
+  margin: 0;
+  color: #989898;
+  font-size: 13px;
+}
+
+@media screen and (max-width: 767px) {
+  .post-card {
+    width: 100%;
+    margin: 20px 0;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+  }
+
+  .profile-container {
+    padding: 12px;
+  }
+
+  .profile-pic {
+    width: 32px;
+    height: 32px;
+  }
+
+  .user-name {
+    font-size: 13px;
+  }
+
+  .post-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .icons-container {
+    padding: 12px;
+  }
+
+  .icon,
+  .liked-icon {
+    font-size: 20px;
+  }
+
+  .likes,
+  .caption,
+  .comments-list,
+  .date {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .caption,
+  .comment-item {
+    font-size: 13px;
+  }
+
+  .date {
+    font-size: 12px;
+  }
+}
+
+.comment-item {
+  list-style-type: none;
+  margin-bottom: 8px;
+}
+
+.comment-text {
+  margin: 0;
+  font-size: 14px;
+  color: #262626;
+}
+
+.comment-user {
+  font-weight: 600;
+}

@@ -1,0 +1,51 @@
+.posts-container {
+  width: 100%;
+}
+
+.posts-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 30px auto;
+  width: 100%;
+  max-width: 935px;
+}
+
+.loader-container {
+  min-height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-container {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-image {
+  width: 48px;
+}
+
+.failure-heading {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #262626;
+}
+
+.failure-description {
+  margin-top: 8px;
+  color: #7e858e;
+}
+
+.retry-btn {
+  margin-top: 20px;
+  background-color: #4094ef;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  cursor: pointer;
+}

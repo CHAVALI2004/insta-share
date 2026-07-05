@@ -1,0 +1,101 @@
+.search-posts-container {
+  width: 100%;
+}
+
+.search-results-container {
+  width: 100%;
+}
+
+.search-loader,
+.search-failure,
+.search-empty {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-results-heading {
+  width: 70%;
+  margin: 30px auto 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.search-posts-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.search-empty-image,
+.search-failure-image {
+  width: 280px;
+}
+
+.search-empty-heading,
+.search-failure-heading {
+  margin-top: 24px;
+  margin-bottom: 0;
+  font-size: 30px;
+  font-weight: 500;
+  color: #262626;
+}
+
+.search-empty-description,
+.search-failure-description {
+  margin-top: 10px;
+  color: #7e858e;
+  font-size: 16px;
+  text-align: center;
+}
+
+.retry-btn {
+  margin-top: 24px;
+  background-color: #4094ef;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  opacity: 0.9;
+}
+
+@media screen and (max-width: 767px) {
+  .search-results-heading {
+    width: 92%;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 16px;
+  }
+
+  .search-posts-list {
+    width: 100%;
+  }
+
+  .search-empty-image,
+  .search-failure-image {
+    width: 200px;
+  }
+
+  .search-empty-heading,
+  .search-failure-heading {
+    font-size: 24px;
+  }
+
+  .search-empty-description,
+  .search-failure-description {
+    font-size: 14px;
+    width: 260px;
+  }
+
+  .retry-btn {
+    padding: 10px 20px;
+  }
+}

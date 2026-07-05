@@ -1,0 +1,51 @@
+.failure-view-container {
+  width: 100%;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-view-image {
+  width: 340px;
+  max-width: 90%;
+}
+
+.failure-view-heading {
+  margin-top: 28px;
+  margin-bottom: 24px;
+  color: #262626;
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.failure-view-button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: #4094ef;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 767px) {
+  .failure-view-image {
+    width: 220px;
+  }
+
+  .failure-view-heading {
+    width: 260px;
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .failure-view-button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
